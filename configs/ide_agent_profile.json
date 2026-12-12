@@ -1,0 +1,9 @@
+{
+  "workspace_name": "antigravity-studio",
+  "default_model": "gemini-pro",
+  "artifact_mode": "structured-markdown",
+  "mcp_servers": [
+    { "name": "filesystem", "transport": "stdio" },
+    { "name": "browser-preview", "transport": "http" }
+  ]
+}
